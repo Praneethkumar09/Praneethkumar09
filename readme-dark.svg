@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520">
+  <defs>
+    <pattern id="grid-dark" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1f242d" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  
+  <rect width="900" height="520" rx="16" fill="#0d1117" />
+  <rect width="900" height="520" rx="16" fill="url(#grid-dark)" />
+  <rect width="900" height="520" rx="16" fill="none" stroke="#30363d" stroke-width="1.5" />
+
+  
+  <rect x="28" y="28" width="540" height="120" rx="12" fill="#161b22" stroke="#30363d" />
+  <text x="52" y="72" font-family="monospace" font-size="28" font-weight="bold" fill="#f0f6fc">PRANEETH KUMAR T</text>
+  <text x="52" y="100" font-family="monospace" font-size="14" fill="#ff5555">@Praneethkumar09  •  B.Tech AIML (2027)</text>
+  <text x="52" y="126" font-family="monospace" font-size="13" fill="#8b949e">AI/ML Enthusiast  |  Java &amp; Python Full Stack Developer</text>
+
+  
+  <rect x="588" y="28" width="284" height="120" rx="12" fill="#161b22" stroke="#30363d" />
+  <g transform="translate(618, 44)">
+    <rect x="0" y="0" width="24" height="24" rx="4" fill="#ff5555" />
+    <rect x="28" y="0" width="24" height="24" rx="4" fill="#ff5555" opacity="0.6" />
+    <rect x="56" y="0" width="24" height="24" rx="4" fill="#21262d" />
+    <rect x="84" y="0" width="24" height="24" rx="4" fill="#ff5555" opacity="0.8" />
+    <rect x="112" y="0" width="24" height="24" rx="4" fill="#ff5555" />
+    <rect x="140" y="0" width="24" height="24" rx="4" fill="#21262d" />
+    <rect x="168" y="0" width="24" height="24" rx="4" fill="#ff5555" opacity="0.5" />
+    <rect x="196" y="0" width="24" height="24" rx="4" fill="#ff5555" />
+
+    <rect x="0" y="28" width="24" height="24" rx="4" fill="#21262d" />
+    <rect x="28" y="28" width="24" height="24" rx="4" fill="#ff5555" />
+    <rect x="56" y="28" width="24" height="24" rx="4" fill="#ff5555" opacity="0.4" />
+    <rect x="84" y="28" width="24" height="24" rx="4" fill="#21262d" />
+    <rect x="112" y="28" width="24" height="24" rx="4" fill="#ff5555" opacity="0.9" />
+    <rect x="140" y="28" width="24" height="24" rx="4" fill="#ff5555" />
+    <rect x="168" y="28" width="24" height="24" rx="4" fill="#21262d" />
+    <rect x="196" y="28" width="24" height="24" rx="4" fill="#ff5555" opacity="0.7" />
+
+    <rect x="0" y="56" width="24" height="24" rx="4" fill="#ff5555" opacity="0.7" />
+    <rect x="28" y="56" width="24" height="24" rx="4" fill="#21262d" />
+    <rect x="56" y="56" width="24" height="24" rx="4" fill="#ff5555" />
+    <rect x="84" y="56" width="24" height="24" rx="4" fill="#ff5555" opacity="0.8" />
+    <rect x="112" y="56" width="24" height="24" rx="4" fill="#21262d" />
+    <rect x="140" y="56" width="24" height="24" rx="4" fill="#ff5555" opacity="0.5" />
+    <rect x="168" y="56" width="24" height="24" rx="4" fill="#ff5555" />
+    <rect x="196" y="56" width="24" height="24" rx="4" fill="#21262d" />
+  </g>
+
+  
+  <rect x="28" y="168" width="416" height="150" rx="12" fill="#161b22" stroke="#30363d" />
+  <text x="52" y="198" font-family="monospace" font-size="14" font-weight="bold" fill="#ff5555">$ stack --core</text>
+  <text x="52" y="228" font-family="monospace" font-size="13" fill="#c9d1d9">Languages : Python, Java, C, SQL, JS</text>
+  <text x="52" y="254" font-family="monospace" font-size="13" fill="#c9d1d9">FullStack : React, Spring Boot, REST, JWT</text>
+  <text x="52" y="280" font-family="monospace" font-size="13" fill="#c9d1d9">AI / ML   : Scikit-Learn, LangChain, FAISS</text>
+  <text x="52" y="302" font-family="monospace" font-size="13" fill="#8b949e">Tools     : MySQL, Git, Streamlit, Plotly</text>
+
+  
+  <rect x="464" y="168" width="408" height="150" rx="12" fill="#161b22" stroke="#30363d" />
+  <text x="488" y="198" font-family="monospace" font-size="14" font-weight="bold" fill="#ff5555">$ stats --overview</text>
+  <text x="488" y="232" font-family="monospace" font-size="15" fill="#f0f6fc">Contributions : <tspan fill="#ff5555" font-weight="bold">85+</tspan></text>
+  <text x="488" y="260" font-family="monospace" font-size="15" fill="#f0f6fc">Public Repos  : <tspan fill="#ff5555" font-weight="bold">17</tspan></text>
+  <text x="488" y="288" font-family="monospace" font-size="15" fill="#f0f6fc">Total Stars   : <tspan fill="#ff5555" font-weight="bold">4</tspan></text>
+  <text x="488" y="306" font-family="monospace" font-size="12" fill="#8b949e">Certified: AWS  •  SAP</text>
+
+  
+  <rect x="28" y="338" width="844" height="154" rx="12" fill="#161b22" stroke="#30363d" />
+  <text x="52" y="368" font-family="monospace" font-size="14" font-weight="bold" fill="#ff5555">$ gh repo list --pinned</text>
+
+  <rect x="52" y="384" width="186" height="84" rx="8" fill="#0d1117" stroke="#30363d" />
+  <text x="64" y="408" font-family="monospace" font-size="12" font-weight="bold" fill="#f0f6fc">Fake-News-Detection</text>
+  <text x="64" y="430" font-family="monospace" font-size="11" fill="#8b949e">Python • NLP • ML</text>
+  <text x="64" y="452" font-family="monospace" font-size="11" fill="#ff5555">Streamlit App</text>
+
+  <rect x="254" y="384" width="194" height="84" rx="8" fill="#0d1117" stroke="#30363d" />
+  <text x="266" y="408" font-family="monospace" font-size="12" font-weight="bold" fill="#f0f6fc">Smart-Campus-Mgmt</text>
+  <text x="266" y="430" font-family="monospace" font-size="11" fill="#8b949e">React • Spring Boot</text>
+  <text x="266" y="452" font-family="monospace" font-size="11" fill="#ff5555">MySQL • JWT</text>
+
+  <rect x="464" y="384" width="194" height="84" rx="8" fill="#0d1117" stroke="#30363d" />
+  <text x="476" y="408" font-family="monospace" font-size="12" font-weight="bold" fill="#f0f6fc">Intelligent-Doc-QA</text>
+  <text x="476" y="430" font-family="monospace" font-size="11" fill="#8b949e">RAG • LangChain</text>
+  <text x="476" y="452" font-family="monospace" font-size="11" fill="#ff5555">LLM • FAISS</text>
+
+  <rect x="674" y="384" width="174" height="84" rx="8" fill="#0d1117" stroke="#30363d" />
+  <text x="686" y="408" font-family="monospace" font-size="12" font-weight="bold" fill="#f0f6fc">AI-Resume-Analyzer</text>
+  <text x="686" y="430" font-family="monospace" font-size="11" fill="#8b949e">Python • Streamlit</text>
+  <text x="686" y="452" font-family="monospace" font-size="11" fill="#ff5555">Smart Analysis</text>
+</svg>
