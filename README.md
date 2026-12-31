@@ -1,5 +1,5 @@
 <p align="center">
-  <img alt="Praneethkumar09 GitHub Profile" src="./readme-dark.svg?v=3" width="100%">
+  <img alt="Praneethkumar09 GitHub Profile" src="https://raw.githubusercontent.com/Praneethkumar09/Praneethkumar09/main/readme-dark.svg?v=20261231" width="100%">
 </p>
 
 <br>
