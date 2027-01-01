@@ -145,7 +145,7 @@
 
   <rect x="488" y="220" width="174" height="50" rx="8" fill="#0b101b" stroke="#1e293b" />
   <text x="502" y="240" font-family="monospace" font-size="11" fill="#94a3b8">Contributions:</text>
-  <text x="502" y="260" font-family="monospace" font-size="16" font-weight="bold" fill="#f43f5e">85+</text>
+  <text x="502" y="260" font-family="monospace" font-size="16" font-weight="bold" fill="#f43f5e">100</text>
 
   <rect x="674" y="220" width="174" height="50" rx="8" fill="#0b101b" stroke="#1e293b" />
   <text x="688" y="240" font-family="monospace" font-size="11" fill="#94a3b8">Public Repos:</text>
